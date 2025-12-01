@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\szova\\Documents\\GitHub\\restaurantBackEnd\\Restaurant\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|c:\\users\\szova\\documents\\github\\restaurantbackend\\restaurant\\restaurant\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|c:\\users\\szova\\documents\\github\\restaurantbackend\\restaurant\\restaurant\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|c:\\users\\szova\\documents\\github\\restaurantbackend\\restaurant\\restaurant\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|c:\\users\\szova\\documents\\github\\restaurantbackend\\restaurant\\restaurant\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\szova\\Documents\\GitHub\\restaurantBackEnd\\Restaurant\\Restaurant\\Program.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Program.cs",
+              "ToolTip": "C:\\Users\\szova\\Documents\\GitHub\\restaurantBackEnd\\Restaurant\\Restaurant\\Program.cs",
+              "RelativeToolTip": "Restaurant\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T12:00:56.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\szova\\Documents\\GitHub\\restaurantBackEnd\\Restaurant\\Restaurant\\appsettings.json",
+              "RelativeDocumentMoniker": "Restaurant\\appsettings.json",
+              "ToolTip": "C:\\Users\\szova\\Documents\\GitHub\\restaurantBackEnd\\Restaurant\\Restaurant\\appsettings.json",
+              "RelativeToolTip": "Restaurant\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-01T12:00:53.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "C:\\Users\\szova\\Documents\\GitHub\\restaurantBackEnd\\Restaurant\\Restaurant\\Controllers\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Controllers\\ReservationsController.cs",
+              "ToolTip": "C:\\Users\\szova\\Documents\\GitHub\\restaurantBackEnd\\Restaurant\\Restaurant\\Controllers\\ReservationsController.cs",
+              "RelativeToolTip": "Restaurant\\Controllers\\ReservationsController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:48:04.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\szova\\Documents\\GitHub\\restaurantBackEnd\\Restaurant\\Restaurant\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Models\\Reservation.cs",
+              "ToolTip": "C:\\Users\\szova\\Documents\\GitHub\\restaurantBackEnd\\Restaurant\\Restaurant\\Models\\Reservation.cs",
+              "RelativeToolTip": "Restaurant\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:46:18.586Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

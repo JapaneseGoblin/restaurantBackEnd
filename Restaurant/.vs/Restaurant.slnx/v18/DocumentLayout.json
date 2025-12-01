@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\szova\\source\\repos\\Restaurant\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|c:\\users\\szova\\source\\repos\\restaurant\\restaurant\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|c:\\users\\szova\\source\\repos\\restaurant\\restaurant\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|c:\\users\\szova\\source\\repos\\restaurant\\restaurant\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|c:\\users\\szova\\source\\repos\\restaurant\\restaurant\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|c:\\users\\szova\\source\\repos\\restaurant\\restaurant\\migrations\\20251117214015_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\migrations\\20251117214015_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|c:\\users\\szova\\source\\repos\\restaurant\\restaurant\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|c:\\users\\szova\\source\\repos\\restaurant\\restaurant\\models\\rdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B2F0091-5DD7-0109-5826-4D9B31A6CC80}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\models\\rdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\Controllers\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Controllers\\ReservationsController.cs",
+              "ToolTip": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\Controllers\\ReservationsController.cs",
+              "RelativeToolTip": "Restaurant\\Controllers\\ReservationsController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAEgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:21:19.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Restaurant\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\WeatherForecast.cs",
+              "RelativeToolTip": "Restaurant\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:07:29.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251117214015_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\Migrations\\20251117214015_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Migrations\\20251117214015_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\Migrations\\20251117214015_InitialCreate.cs",
+              "RelativeToolTip": "Restaurant\\Migrations\\20251117214015_InitialCreate.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T21:40:16.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\Program.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Program.cs",
+              "ToolTip": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\Program.cs",
+              "RelativeToolTip": "Restaurant\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T21:38:25.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\appsettings.json",
+              "RelativeDocumentMoniker": "Restaurant\\appsettings.json",
+              "ToolTip": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\appsettings.json",
+              "RelativeToolTip": "Restaurant\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-17T21:16:33.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\Models\\RDbContext.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Models\\RDbContext.cs",
+              "ToolTip": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\Models\\RDbContext.cs",
+              "RelativeToolTip": "Restaurant\\Models\\RDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T21:14:22.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Models\\Reservation.cs",
+              "ToolTip": "C:\\Users\\szova\\source\\repos\\Restaurant\\Restaurant\\Models\\Reservation.cs",
+              "RelativeToolTip": "Restaurant\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T21:13:31.885Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
